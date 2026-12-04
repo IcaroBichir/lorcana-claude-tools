@@ -75,8 +75,9 @@ def test_get_meta_no_args_returns_full_snapshot():
 def test_get_meta_filters_by_ink_colors():
     from lorcana_mcp.server import get_meta
     out = get_meta(ink_colors="Amber,Sapphire")
-    assert "Amber/Sapphire" in out
-    assert "Amethyst/Steel" not in out
+    # Only the tier table is filtered; the recent-results section lists every pair.
+    assert "| Amber/Sapphire |" in out
+    assert "| Amethyst/Steel |" not in out
 
 
 # ── list_printings (network fetches all stubbed) ──────────────────────────────

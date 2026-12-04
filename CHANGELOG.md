@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+**`get_meta(event="worlds")`: Disney Lorcana World Championship 2026, all 38 registered constructed decklists.** These come from @DzenanTCG's 2026-12-04 thread. Each image links a dreamborn.ink deck, so the lists were read from dreamborn as text, not transcribed from card grids. These are registrations: there are no standings yet, and `format_event` now says so instead of printing an empty standings table. Field: Amber/Sapphire Detectives 10, Emerald/Ruby Retro (Olaf / Leviathan) 6, Amber/Steel Lilo & Stitch 5, Emerald/Steel Evasive 4, Amber/Emerald 11 split across three decks (Circle of Life 4, Miguel Rivera singers 4, Aurora/Pocahontas Protective 3), and one each of Amethyst/Steel and Amethyst/Emerald. Every list sums to 60 and every card name matches LorcanaJSON. `analyze_game_log` can match opponents against these lists too.
+
+**Tier list and recent results now include DLC London and the Worlds field (snapshot 2026-12-04).** v2.8.0 added London's decklists but left the tier list and "Recent tournament results" on November's inkDecks numbers. Both now reflect London and the Worlds registrations. Amber/Sapphire goes A → S. Amber/Steel goes B → A, and it's now Lilo & Stitch Aggro instead of Steelsong. Emerald/Steel goes S → A (19% of London's field but 2 of 16 Top 16). Amber/Amethyst and Emerald/Sapphire go A → B (absent from Worlds). Emerald/Ruby is renamed Retro Discard. Amber/Steel and Amethyst/Steel are now marked as seen in Hyperia City-era results. Recent results can now list an event with no champion yet. One test checked that an ink filter dropped other pairs from the whole output; it now checks only the tier table, since the recent-results section always lists every pair.
+
 ## 2.8.0 — 2026-11-16
 
 **Illumineer's Quest cards are recognized, and quest-only cards are a new classification.** TCGPlayer lists cards from the co-op boxes (e.g. *The Great Hunny Rescue*) under their own `Illumineer's Quest: …` set. `enrich_csv` used to leave them all blank as "unmatched". Now each row is classified:
