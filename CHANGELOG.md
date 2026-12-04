@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 2.9.0 — 2026-12-04
 
 **`get_meta(event="worlds")`: Disney Lorcana World Championship 2026, all 38 registered constructed decklists.** These come from @DzenanTCG's 2026-12-04 thread. Each image links a dreamborn.ink deck, so the lists were read from dreamborn as text, not transcribed from card grids. These are registrations: there are no standings yet, and `format_event` now says so instead of printing an empty standings table. Field: Amber/Sapphire Detectives 10, Emerald/Ruby Retro (Olaf / Leviathan) 6, Amber/Steel Lilo & Stitch 5, Emerald/Steel Evasive 4, Amber/Emerald 11 split across three decks (Circle of Life 4, Miguel Rivera singers 4, Aurora/Pocahontas Protective 3), and one each of Amethyst/Steel and Amethyst/Emerald. Every list sums to 60 and every card name matches LorcanaJSON. `analyze_game_log` can match opponents against these lists too.
 
